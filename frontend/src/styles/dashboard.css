@@ -1,0 +1,103 @@
+.dashboard {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: stretch;  /* changed from flex-start */
+  padding: 20px;
+  gap: 10px;
+   width: 160%;
+  height: 100vh;  /* full screen height */
+  background-color: #f5f6fa;
+  box-sizing: border-box;
+  flex-wrap: nowrap;
+}
+
+
+/* Left Sidebar */
+.sidebar {
+  flex: 0.5;
+  max-width: 25%;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+ /* Fill height */
+  height: 95%;
+  align-self: stretch; /* this makes sidebar take full height */
+
+  /* Align contents vertically */
+  display: flex; 
+  flex-direction: column;
+  justify-content: center; /* spreads content a little tighter*/
+  justify-items: center;
+}
+
+
+/* Center Table */
+.main-content {
+  flex: 1.5;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  /* Fill height */
+  height: 95%;
+  align-self: stretch;
+  /* Align table content */
+    display: flex;
+    flex-direction: column;
+    justify-content: stretch;
+   
+}
+
+/* Right Calendar */
+.calendar-section {
+  flex: 1.5;
+  max-width: 50%;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+   /* Fill height */
+  height: 95%;
+  align-self: stretch;
+
+  /* Center calendar content */
+    display: flex;
+    flex-direction: column;
+    justify-content: stretch;
+    align-items: stretch;
+    text-align: center;
+}
+/* Reduce size of the month title (e.g. "September 2025") */
+.fc-toolbar-title {
+  font-size: 1.25rem !important;  /* adjust: try 0.9rem for smaller */
+  font-weight: 600;            /* keep it readable */
+  white-space: nowrap;         /* prevent wrapping */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fc-button {
+  font-size: 0.8rem !important;
+  padding: 4px 8px !important;
+}
+
+ 
+
+.sidebar-title,
+.main-content h3,
+.calendar-section h3 {
+  text-align: center;
+  color: #222;
+}
+
+/* Remove scrollbars from entire page */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* hides both horizontal and vertical scrollbars */
+  height: 100%;
+  width: 100%;
+}
+/* Ensure dashboard takes full viewport */

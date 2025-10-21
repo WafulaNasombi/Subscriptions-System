@@ -1,0 +1,32 @@
+.summary-card {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.summary-label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #ddd;
+}
+
+.summary-content {
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 22px;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #fff;
+}
+
+.summary-icon {
+  font-size: 22px;
+}
+
+.summary-count {
+  font-size: 24px;
+}
